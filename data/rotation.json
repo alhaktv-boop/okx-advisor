@@ -14,8 +14,8 @@
   "LTC-USDT": 0.0,
   "BNB-USDT": 0.0
  },
- "last_ts": 1795824000000,
- "last_rebal": 1795305600000,
+ "last_ts": 1795910400000,
+ "last_rebal": 1795910400000,
  "equity": [
   {
    "ts": 1791676800000,
@@ -261,6 +261,11 @@
    "ts": 1795824000000,
    "eq": 309.67,
    "btc": 59374.2
+  },
+  {
+   "ts": 1795910400000,
+   "eq": 309.67,
+   "btc": 60009.0
   }
  ],
  "log": [
@@ -310,6 +315,11 @@
   },
   {
    "ts": 1795305600000,
+   "why": "BTC under its 100-day average: stay in cash",
+   "acts": []
+  },
+  {
+   "ts": 1795910400000,
    "why": "BTC under its 100-day average: stay in cash",
    "acts": []
   }
